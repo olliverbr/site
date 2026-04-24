@@ -1,13 +1,12 @@
-<!DOCTYPE html><html lang="pt-br">
-
-<head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>olliver</title>
-<style>
-    img {
-        width: 150px;
-    }
-</style>
+<!DOCTYPE html><html lang="pt-br"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>olliver</title>
+    <style>
+        img {
+            width: 150px;
+        }
+    </style>
 </head>
 
 <body>
@@ -47,6 +46,44 @@
                 <p>este foi o meu primeiro site que desenvolvi</p>
             </article>
         </section>
+
+        <section id="habilidades">
+
+            <h2>abilidades e técnologia</h2>
+
+            <table>
+                
+                <thead>
+                    <tr>
+                        <th>tecnologia</th>
+                        <th>nivél</th>
+                        <th>descrição</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>html</td>
+                        <td>basico</td>
+                        <td>capáz de construir estruturas de paginas web </td>
+                    </tr>
+
+                    <tr>
+                        <td>css</td>
+                        <td>avançado</td>
+                        <td>experincia com checkbox </td>
+                    </tr>
+
+                      <tr>
+                        <td>javascript</td>
+                        <td>avançado</td>
+                        <td>desenvolvimento de script do lado do clinte para interações</td>
+                    </tr>
+                </tbody>
+                </table>
+
+        </section>
+
         <footer>
             <p>direitos reservados a jefferson</p>
             <section id="contato">
@@ -54,13 +91,42 @@
                 <p>tem um projeto em mente,entre em contato</p>
                 <address>
                     Email: <a href="mailto:magalhaesmarques885@gmail.com">magalhaesmarques885@gmail.com</a> <br>
-                    telefone: <a href="tel55+999999999">55+999999999</a>
-
-
-                </address>
+                    telefone: <a href="tel55+999999999">55+999999999</a></address>
 
             </section>
         </footer>
+        <form action="">
+            <label for="nome">nome:</label>
+            <input type="text" id="nome" nome="nome" required> <br>
+            <label for="email">email:</label>
+            <input type="email" id="email" nome="email" required> <br>
+            <label for="tefone">telefone:</label>
+            <input type="tel" id="telefone" nome="telefone"> <br>
+            <label for="assunto">assunto:</label>
+            <select name="assunto" id="assunto">
+                <option value="orçamento">orçamento</option>
+                <option value="duvida">duvida</option>
+                <option value="outros">outros</option>
+
+            </select>
+
+            <br>
+
+            <label for="mensagem">mensagem:</label>
+            <textarea name="mensagem" id="mensagem" cols="30" rows="10" qreuired></textarea>
+
+            <br>
+
+            <input type="checkbox" id="inscricao" nome="inscricao">
+            <label for="inscricao">voce deseja receber minha news lettle?</label>
+
+            <br>
+
+            <input type="submit" value="enviar mensagem">
+
+
+
+        </form>
 </body>
 
 </html>
